@@ -1,0 +1,32 @@
+{
+  "title": "Lean 4 Formal Verification and Exact 128-Bit Integer Farkas Certificates for Cap Sets in AG(n, 3)",
+  "description": "Complete pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization (7 modules, 3,616 lines, 253 declarations, 44 top-level audited theorems with zero sorry, zero native_decide, standard foundational axioms only), barrier interior-point GPU column-generation solver, exact 128-bit integer Farkas certificate archive (cap_set_farkas_certificates.txt), and zero-floating-point C++17 OpenMP and Python verifiers accompanying 'A Recursive Codimension-2 Affine-Plane Flag Hierarchy and Exact Integer Farkas Certificates for Cap Sets in AG(n, 3)' (DOI: 10.5281/zenodo.24850387), proving r(5) = 45 in the pure Lean 4 kernel, reproving Potechin's r(6) = 112 and unique 112-cap hyperplane spectrum {(22,45,45), (36,36,40)}, and establishing new upper bounds r(7) <= 286, r(8) <= 759, r(9) <= 2,041, and r(10) <= 5,548.",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Hashimoto, Katsutoshi",
+      "affiliation": "Independent Researcher, Kyoto, Japan",
+      "orcid": "0009-0009-8292-5085"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24850387",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    }
+  ],
+  "keywords": [
+    "cap set problem",
+    "affine geometry AG(n, 3)",
+    "three-term arithmetic progressions",
+    "flag algebras",
+    "Farkas certificate",
+    "formal verification",
+    "Lean 4",
+    "Mathlib"
+  ]
+}

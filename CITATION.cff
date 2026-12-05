@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization or the exact 128-bit integer Farkas certificates, please cite it as below."
+authors:
+  - family-names: "Hashimoto"
+    given-names: "Katsutoshi"
+    orcid: "https://orcid.org/0009-0009-8292-5085"
+    affiliation: "Independent Researcher, Kyoto, Japan"
+title: "Lean 4 Formal Verification and Exact 128-Bit Integer Farkas Certificates for Cap Sets in AG(n, 3)"
+version: 1.0.0
+doi: 10.5281/zenodo.24850402
+url: "https://github.com/ramuza0113-sketch/cap-set-flag-lean4"
+date-released: 2026-12-05
+license: MIT

@@ -1,0 +1,106 @@
+{
+  "project": "Recursive Codimension-2 Affine-Plane Flag Hierarchy and Exact Farkas Bounds for Cap Sets in AG(n, 3)",
+  "certified_bounds": {
+    "3": 9,
+    "4": 20,
+    "5": 45,
+    "6": 112,
+    "7": 286,
+    "8": 759,
+    "9": 2041,
+    "10": 5548
+  },
+  "potechin_m112_surviving_triples": [
+    [
+      22,
+      45,
+      45
+    ],
+    [
+      36,
+      36,
+      40
+    ]
+  ],
+  "certificate_file": "cap_set_farkas_certificates.txt",
+  "certificate_size_bytes": 150532,
+  "certificate_sha256": "9a9e1c1cb5859459d55727808434c3ce0a07126c4bc7b091dc43d39a4f26e5c4",
+  "dimensions_6_to_10": {
+    "6": {
+      "upper_bound": 112,
+      "refuted_m": 113,
+      "ub_1step": 114,
+      "nT_pencils": 52,
+      "nRows_dual": 396,
+      "total_valid_grids": 2389886,
+      "D_n": "364",
+      "G2_n": "11011",
+      "mu_X": "-21669346418",
+      "mu_Z": "1183010187",
+      "lhs_exact": "5138483072905",
+      "rhs_exact": "5118785074480",
+      "strict_margin": "19697998425"
+    },
+    "7": {
+      "upper_bound": 286,
+      "refuted_m": 287,
+      "ub_1step": 292,
+      "nT_pencils": 225,
+      "nRows_dual": 1754,
+      "total_valid_grids": 1458139146,
+      "D_n": "1093",
+      "G2_n": "99463",
+      "mu_X": "-5581321570200",
+      "mu_Z": "103946892143",
+      "lhs_exact": "4238485256990609",
+      "rhs_exact": "4236710673546547",
+      "strict_margin": "1774583444062"
+    },
+    "8": {
+      "upper_bound": 759,
+      "refuted_m": 760,
+      "ub_1step": 759,
+      "nT_pencils": 850,
+      "nRows_dual": 2,
+      "total_valid_grids": 0,
+      "D_n": "3280",
+      "G2_n": "896260",
+      "mu_X": "5491262408",
+      "mu_Z": "0",
+      "lhs_exact": "18011340698240",
+      "rhs_exact": "18011094782240",
+      "strict_margin": "245916000"
+    },
+    "9": {
+      "upper_bound": 2041,
+      "refuted_m": 2042,
+      "ub_1step": 2041,
+      "nT_pencils": 4720,
+      "nRows_dual": 2,
+      "total_valid_grids": 0,
+      "D_n": "9841",
+      "G2_n": "8069620",
+      "mu_X": "231259391654",
+      "mu_Z": "0",
+      "lhs_exact": "2275823673267014",
+      "rhs_exact": "2275820479770734",
+      "strict_margin": "3193496280"
+    },
+    "10": {
+      "upper_bound": 5548,
+      "refuted_m": 5549,
+      "ub_1step": 5548,
+      "nT_pencils": 27744,
+      "nRows_dual": 2,
+      "total_valid_grids": 0,
+      "D_n": "29524",
+      "G2_n": "72636421",
+      "mu_X": "10162733350403",
+      "mu_Z": "0",
+      "lhs_exact": "300044539437298172",
+      "rhs_exact": "300044445770628224",
+      "strict_margin": "93666669948"
+    }
+  },
+  "total_certification_time_s": 348.04
+}
